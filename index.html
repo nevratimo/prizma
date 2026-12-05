@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Призма возможностей — Формула успеха</title>
+<meta name="description" content="Призма возможностей — цифровая платформа «Формула успеха». Объединяем потенциал молодёжи, опыт старшего поколения и возможности бизнеса, чтобы создавать новые идеи, проекты и рабочие места.">
+<meta name="theme-color" content="#060A26">
+<meta property="og:title" content="Призма возможностей — Формула успеха">
+<meta property="og:description" content="Two generations. One idea. One business.">
+<meta property="og:image" content="assets/img/poster.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.6 3-6 7-6s7 2.4 7 6"/><circle cx="17" cy="7" r="2.8"/><path d="M17 12.5c3 0 5 1.9 5 5"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></symbol>
+    <symbol id="i-task" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01M9 13h.01M15 13h.01"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v4c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 17c-3.3 0-6-1.3-6-3M15 10.2c3.4.2 6 1.4 6 2.8 0 1.7-2.7 3-6 3"/><path d="M21 13v4c0 1.7-2.7 3-6 3-2 0-3.8-.5-4.9-1.3"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3c1-3 4-8 12-9-1 8-6 11-9 12z"/><circle cx="14.5" cy="9.5" r="1.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18"/><rect x="5" y="11" width="3" height="7"/><rect x="10.5" y="7" width="3" height="11"/><rect x="16" y="3" width="3" height="15"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/><path d="M9.5 15l1.5-6h2l1.5 6M10 13h4"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="9" ry="4"/><path d="M5 12v7M19 12v7M12 13v8"/></symbol>
+    <symbol id="i-gate" viewBox="0 0 24 24"><path d="M4 21V9a8 8 0 0116 0v12"/><path d="M4 21h16M12 13v4"/><circle cx="12" cy="11" r="2"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__grid"></div>
+  <div class="loader__hud loader__hud--tl">PRISM_OS <b>v2.6</b><br>SESSION 0x2026</div>
+  <div class="loader__hud loader__hud--tr">SHE UNITES<br>КЕЙС №02</div>
+  <div class="loader__center">
+    <div class="loader__mark" data-mark="loader"></div>
+    <div class="loader__word"><span>ФОРМУЛА</span> <em>УСПЕХА</em></div>
+    <div class="loader__log" id="loaderLog">ИНИЦИАЛИЗАЦИЯ ПРИЗМЫ…</div>
+  </div>
+  <div class="loader__bottom">
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+    <div class="loader__pct"><span id="loaderPct">000</span>%</div>
+  </div>
+  <div class="loader__shutter">
+    <i style="--c:var(--cobalt)"></i><i style="--c:var(--pink)"></i><i style="--c:var(--sand)"></i><i style="--c:var(--navy)"></i>
+  </div>
+</div>
+
+<!-- ============ CURSOR / FX ============ -->
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label"></span></div><div class="cursor__dot"></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Формула успеха — на главную">
+    <span class="nav__mark" data-mark="nav"></span>
+    <span class="nav__word"><span>ФОРМУЛА</span> <em>УСПЕХА</em></span>
+  </a>
+  <nav class="nav__links" aria-label="Разделы">
+    <a href="#potential">Потенциал</a>
+    <a href="#platform">Платформа</a>
+    <a href="#generations">Поколения</a>
+    <a href="#mentorship">Dual Mentorship</a>
+    <a href="#impact">Эффект</a>
+    <a href="#reel">Ролик</a>
+  </nav>
+  <div class="nav__right">
+    <button class="sfx" id="sfxToggle" type="button" aria-pressed="false" aria-label="Звуки интерфейса"><span class="sfx__bars"><i></i><i></i><i></i><i></i></span><span class="sfx__txt">SFX</span></button>
+    <a href="#join" class="btn btn--sm btn--pink magnetic"><span>Присоединиться</span></a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__bg"><i></i><i></i><i></i><i></i></div>
+  <div class="menu__inner">
+    <nav class="menu__links">
+      <a href="#potential"><small>01</small>Потенциал</a>
+      <a href="#problem"><small>02</small>Проблема</a>
+      <a href="#platform"><small>03</small>Платформа</a>
+      <a href="#generations"><small>04</small>Два поколения</a>
+      <a href="#mentorship"><small>05</small>Dual Mentorship</a>
+      <a href="#impact"><small>06</small>Эффект</a>
+      <a href="#reel"><small>07</small>Ролик</a>
+      <a href="#join"><small>08</small>Участие</a>
+    </nav>
+    <div class="menu__meta">
+      <p class="mono">TWO GENERATIONS.<br>ONE IDEA.<br>ONE BUSINESS.</p>
+      <p class="mono dim">SHE UNITES · 2026 · КЕЙС №02</p>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero" data-theme="dark">
+  <canvas class="hero__canvas" id="prism"></canvas>
+  <div class="hero__vignette"></div>
+
+  <div class="hud hud--tl mono"><span class="dot-live"></span> PRISM_OS v2.6 // СБОРКА 0207</div>
+  <div class="hud hud--tr mono">TASHKENT · 41.2995°N 69.2401°E<br><span id="clock">--:--:--</span> UTC+5</div>
+  <div class="hud hud--bl mono">SHE UNITES · 2026 · КЕЙС №02</div>
+  <a href="#statement" class="hud hud--br mono scroll-cue">SCROLL TO EXPLORE <i></i></a>
+
+  <div class="hero__content container">
+    <p class="eyebrow hero__eyebrow"><span class="pill-num">✦</span> Цифровая платформа «Формула успеха»</p>
+    <h1 class="hero__title">
+      <span class="line"><span class="line__in">Призма</span></span>
+      <span class="line"><span class="line__in grad-text">возможностей</span></span>
+    </h1>
+    <div class="hero__row">
+      <p class="hero__lead">Соединяем студентов, университеты, предпринимателей, экспертов и инвесторов в&nbsp;одну экосистему, где идея становится бизнесом, а&nbsp;опыт — новой профессией.</p>
+      <div class="hero__ctas">
+        <a href="#join" class="btn btn--pink magnetic"><span>Стать участником</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#reel" class="btn btn--ghost magnetic"><svg class="ic"><use href="#i-play"/></svg><span>Смотреть ролик · 2:00</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero__slogan mono">TWO GENERATIONS <i>·</i> ONE IDEA <i>·</i> ONE BUSINESS</div>
+</section>
+
+<!-- ============ RIBBONS ============ -->
+<section class="ribbons" aria-label="Участники экосистемы">
+  <div class="ribbon ribbon--pink"><div class="ribbon__track" data-marquee>
+    <span>Студенты</span><b>✦</b><span>Университеты</span><b>✦</b><span>Предприниматели</span><b>✦</b><span>Компании</span><b>✦</b><span>Эксперты</span><b>✦</b><span>Инвесторы</span><b>✦</b><span>Наставники</span><b>✦</b>
+  </div></div>
+  <div class="ribbon ribbon--cobalt"><div class="ribbon__track ribbon__track--rev" data-marquee>
+    <span>Two generations</span><b>◆</b><span>One idea</span><b>◆</b><span>One business</span><b>◆</b><span>Dual mentorship</span><b>◆</b><span>Рабочие места</span><b>◆</b><span>Проектная занятость</span><b>◆</b>
+  </div></div>
+</section>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement" id="statement" data-theme="dark">
+  <img class="glass glass--prism" src="assets/img/prism-glass.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="container">
+    <p class="section-tag mono"><span>00</span> МАНИФЕСТ</p>
+    <p class="statement__text" data-reveal-words>
+      Мы объединяем потенциал молодёжи
+      <span class="chip-icon" data-cycle="cap,rocket,bulb" style="--c:var(--cobalt)"><svg><use href="#i-cap"/></svg></span>
+      профессиональный опыт старшего поколения
+      <span class="chip-icon" data-cycle="compass,chat,chart" style="--c:var(--pink)"><svg><use href="#i-compass"/></svg></span>
+      и возможности бизнеса
+      <span class="chip-icon" data-cycle="building,coins,brief" style="--c:var(--sand)"><svg><use href="#i-building"/></svg></span>
+      — чтобы создавать новые идеи, проекты и рабочие места.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 01 POTENTIAL ============ -->
+<section class="potential light" id="potential" data-theme="light" data-jump="Потенциал">
+  <div class="container">
+    <div class="sec-head">
+      <p class="section-tag mono"><span>01</span> ПОТЕНЦИАЛ</p>
+      <h2 class="h2" data-split>За каждой цифрой — <em>огромный предприни&shy;мательский</em> потенциал</h2>
+      <p class="sec-head__sub">Студентов в Узбекистане становится больше с каждым годом. Этой энергии нужны практические инструменты, наставники, партнёры и возможности для реализации.</p>
+    </div>
+
+    <div class="stats">
+      <article class="stat stat--main reveal">
+        <div class="stat__bg" style="background-image:url(assets/img/students-group.jpg)"></div>
+        <div class="stat__main-grid">
+          <div>
+            <div class="stat__num"><span data-count="1.535" data-decimals="3">0</span><small>млн</small></div>
+            <p class="stat__label">студентов обучаются в вузах Узбекистана<br><b class="sand">2025/2026 учебный год</b></p>
+            <p class="stat__pill"><b>+7,1%</b> к 2024/2025 · ≈ +102 тыс. человек</p>
+          </div>
+          <div class="bars" role="img" aria-label="Число студентов, тыс. человек: 21/22 — 808,4; 22/23 — 1042,1; 23/24 — 1314,5; 24/25 — 1432,8; 25/26 — 1535">
+            <div class="bar" style="--h:52.7%"><b>808,4</b><i></i><span>21/22</span></div>
+            <div class="bar" style="--h:67.9%"><b>1 042,1</b><i></i><span>22/23</span></div>
+            <div class="bar" style="--h:85.6%"><b>1 314,5</b><i></i><span>23/24</span></div>
+            <div class="bar" style="--h:93.3%"><b>1 432,8</b><i></i><span>24/25</span></div>
+            <div class="bar bar--hot" style="--h:100%"><b>1 535</b><i></i><span>25/26</span></div>
+            <p class="bars__cap mono">число студентов, тыс. человек</p>
+          </div>
+        </div>
+        <p class="stat__src">Источник: Национальный комитет Республики Узбекистан по статистике, на начало учебного года</p>
+      </article>
+
+      <article class="stat stat--card reveal">
+        <span class="stat__top" style="--c:var(--cobalt)"></span>
+        <div class="stat__num stat__num--blue"><span data-count="750">0</span></div>
+        <p class="stat__label">стартапов в экосистеме Узбекистана<br>по итогам 2025 года</p>
+        <div class="cmp">
+          <div class="cmp__row"><span>2024</span><div class="cmp__bar"><i style="--w:53.3%"></i></div><b>400</b></div>
+          <div class="cmp__row cmp__row--hot"><span>2025</span><div class="cmp__bar"><i style="--w:100%"></i></div><b>750</b></div>
+        </div>
+      </article>
+
+      <article class="stat stat--card reveal">
+        <span class="stat__top" style="--c:var(--pink)"></span>
+        <div class="stat__num stat__num--pink">$<span data-count="329">0</span><small>млн</small></div>
+        <p class="stat__label">объём инвестиций в стартапы<br>за 2025 год</p>
+        <div class="cmp cmp--pink">
+          <div class="cmp__row"><span>2024</span><div class="cmp__bar"><i style="--w:21.1%"></i></div><b>$69,5 млн</b></div>
+          <div class="cmp__row cmp__row--hot"><span>2025</span><div class="cmp__bar"><i style="--w:100%"></i></div><b>$329 млн</b></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="stats__foot">
+      <p class="stat__src">Источник по стартапам и инвестициям: IT Park Uzbekistan (outsource.gov.uz), итоги 2025 года.</p>
+      <p class="disclaimer"><svg class="ic"><use href="#i-spark"/></svg> Общенациональные данные — не результаты платформы</p>
+    </div>
+
+    <div class="needs">
+      <p class="needs__lead">Потенциалу не хватает</p>
+      <div class="needs__chips">
+        <span class="nchip" style="--c:var(--cobalt)">практики</span>
+        <span class="nchip" style="--c:var(--pink)">наставников</span>
+        <span class="nchip" style="--c:#C9922E">партнёров</span>
+        <span class="nchip" style="--c:var(--navy)">возможностей</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 PROBLEM → ECOSYSTEM ============ -->
+<section class="problem" id="problem" data-theme="dark" data-jump="Проблема">
+  <div class="eco">
+    <div class="eco__head container">
+      <p class="section-tag mono"><span>02</span> <b class="eco__tag-a">ПРОБЛЕМА</b><b class="eco__tag-b">РЕШЕНИЕ</b></p>
+      <div class="eco__titles">
+        <h2 class="h2 eco__t eco__t--a">Идеи есть — <em>не хватает возможностей</em></h2>
+        <h2 class="h2 eco__t eco__t--b">«Формула успеха» <em>соединяет всех</em> в одну экосистему</h2>
+      </div>
+    </div>
+
+    <div class="eco__stage">
+      <svg class="eco__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="eco__ring"></div>
+
+      <div class="eco__center">
+        <div class="eco__student">
+          <div class="avatar avatar--lg" data-avatar="student"></div>
+          <div class="eco__have">
+            <span><svg class="ic"><use href="#i-check"/></svg>Знания</span>
+            <span><svg class="ic"><use href="#i-check"/></svg>Идеи</span>
+          </div>
+        </div>
+        <div class="eco__prism" data-mark="eco"></div>
+      </div>
+
+      <div class="eco__gap" style="--x:18%;--y:22%"><svg class="ic"><use href="#i-x"/></svg>Команда</div>
+      <div class="eco__gap" style="--x:82%;--y:20%"><svg class="ic"><use href="#i-x"/></svg>Опыт</div>
+      <div class="eco__gap" style="--x:14%;--y:76%"><svg class="ic"><use href="#i-x"/></svg>Наставник</div>
+      <div class="eco__gap" style="--x:86%;--y:78%"><svg class="ic"><use href="#i-x"/></svg>Доступ к бизнесу</div>
+
+      <div class="eco__node" data-i="0"><svg class="ic"><use href="#i-users"/></svg><span>Студенты</span></div>
+      <div class="eco__node" data-i="1"><svg class="ic"><use href="#i-cap"/></svg><span>Университеты</span></div>
+      <div class="eco__node" data-i="2"><svg class="ic"><use href="#i-brief"/></svg><span>Предприниматели</span></div>
+      <div class="eco__node" data-i="3"><svg class="ic"><use href="#i-building"/></svg><span>Компании</span></div>
+      <div class="eco__node" data-i="4"><svg class="ic"><use href="#i-compass"/></svg><span>Эксперты</span></div>
+      <div class="eco__node" data-i="5"><svg class="ic"><use href="#i-coins"/></svg><span>Инвесторы</span></div>
+    </div>
+
+    <p class="eco__caption container">
+      <span class="eco__cap-a">У студента есть знания и идеи — но нет команды, опыта, наставника и доступа к реальному бизнесу.</span>
+      <span class="eco__cap-b">Разрозненные участники и возможности собираются в единую предпринимательскую экосистему.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ 03 PLATFORM ============ -->
+<section class="platform" id="platform" data-theme="dark" data-jump="Платформа">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <p class="section-tag mono"><span>03</span> ПЛАТФОРМА</p>
+      <h2 class="h2 h2--xl" data-split>Призма <em>возможностей</em></h2>
+      <p class="sec-head__sub">Шесть модулей цифровой платформы «Формула успеха» — путь от первой идеи до пилота с реальной компанией.</p>
+    </div>
+
+    <div class="platform__grid">
+      <div class="platform__sticky">
+        <div class="device">
+          <div class="device__bar"><i></i><i></i><i></i><span class="mono">formula-uspeha · личный кабинет</span></div>
+          <div class="device__screen">
+            <img src="assets/img/ui-business.jpg" alt="Демо-макет: задачи от компаний в личном кабинете студента" class="device__img is-active" data-shot="0" loading="lazy">
+            <img src="assets/img/ui-navigator.jpg" alt="Демо-макет: AI Business Navigator помогает проработать идею" class="device__img" data-shot="1" loading="lazy">
+            <div class="device__pop" id="devicePop" aria-live="polite"></div>
+          </div>
+          <span class="device__badge mono">ДЕМО-МАКЕТ КОНЦЕПЦИИ</span>
+        </div>
+      </div>
+
+      <ol class="modules">
+        <li class="module is-active" data-module="0" data-shot="0">
+          <span class="module__num mono">01 //</span>
+          <div><h3>Business Experience</h3><p>Стажировки, оплачиваемые проектные задания и реальные бизнес-задачи от компаний.</p>
+          <div class="tags"><span>Практика</span><span>Стажировки</span><span>Задачи компаний</span></div></div>
+        </li>
+        <li class="module" data-module="1" data-shot="1">
+          <span class="module__num mono">02 //</span>
+          <div><h3>AI Business Navigator</h3><p>ИИ-помощник структурирует идею: аудитория, рынок, бизнес-модель, риски и следующие шаги. Помогает думать — не заменяет экспертизу.</p>
+          <div class="tags"><span>ИИ</span><span>Бизнес-модель</span><span>Гипотезы</span></div></div>
+        </li>
+        <li class="module" data-module="2" data-shot="1">
+          <span class="module__num mono">03 //</span>
+          <div><h3>Mentor Marketplace</h3><p>Dual Mentorship: молодой специалист в цифровых технологиях и опытный предприниматель ведут команду вместе.</p>
+          <div class="tags"><span>Наставники</span><span>Консультации</span><span>Возмездно</span></div></div>
+        </li>
+        <li class="module" data-module="3" data-shot="0">
+          <span class="module__num mono">04 //</span>
+          <div><h3>Open Table</h3><p>Открытые бизнес-встречи студентов с предпринимателями и руководителями: живой опыт без барьеров.</p>
+          <div class="tags"><span>Нетворкинг</span><span>Бизнес-встречи</span></div></div>
+        </li>
+        <li class="module" data-module="4" data-shot="1">
+          <span class="module__num mono">05 //</span>
+          <div><h3>Startup Lab</h3><p>Межуниверситетские команды, проверка гипотез и прототипирование собственных стартапов.</p>
+          <div class="tags"><span>Команды</span><span>Прототипы</span><span>Межвуз</span></div></div>
+        </li>
+        <li class="module" data-module="5" data-shot="0">
+          <span class="module__num mono">06 //</span>
+          <div><h3>Corporate Challenge</h3><p>Кейсы компаний, Demo Day и Investor Gate: студенческие решения доходят до пилота и внедрения.</p>
+          <div class="tags"><span>Demo Day</span><span>Пилоты</span><span>Инвесторы</span></div></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY (role switcher) ============ -->
+<section class="journey" id="journey" data-theme="dark" data-jump="Путь">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <p class="section-tag mono"><span>✦</span> ТВОЙ ПУТЬ</p>
+      <h2 class="h2" data-split>Выберите свою <em>грань призмы</em></h2>
+      <p class="sec-head__sub">У каждого участника — свой маршрут внутри платформы. Переключайте роли и смотрите, как меняется путь.</p>
+    </div>
+
+    <div class="jr">
+      <div class="jr__tabs" role="tablist" aria-label="Роль участника">
+        <span class="jr__ind" aria-hidden="true"></span>
+        <button role="tab" class="jr__tab is-active" data-role="student" aria-selected="true">Студент</button>
+        <button role="tab" class="jr__tab" data-role="mentor" aria-selected="false">Наставник</button>
+        <button role="tab" class="jr__tab" data-role="company" aria-selected="false">Компания</button>
+        <button role="tab" class="jr__tab" data-role="uni" aria-selected="false">Университет</button>
+      </div>
+
+      <div class="jr__panel" role="tabpanel" aria-live="polite">
+        <div class="jr__card">
+          <div class="jr__glow"></div>
+          <div class="jr__avatar avatar" data-jr-avatar></div>
+          <p class="jr__kicker mono" data-jr="kicker"></p>
+          <h3 class="jr__title" data-jr="title"></h3>
+          <p class="jr__text" data-jr="text"></p>
+          <div class="jr__chips" data-jr="chips"></div>
+        </div>
+        <ol class="jr__steps">
+          <span class="jr__rail" aria-hidden="true"><i></i></span>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STRIPES TRANSITION ============ -->
+<div class="stripes" aria-hidden="true">
+  <i style="--c:var(--cobalt)"></i><i style="--c:var(--pink)"></i><i style="--c:var(--sand)"></i><i style="--c:var(--navy)"></i>
+</div>
+
+<!-- ============ 04 GENERATIONS ============ -->
+<section class="generations light light--warm" id="generations" data-theme="light" data-jump="Поколения">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <p class="section-tag mono"><span>04</span> ДВА ПОКОЛЕНИЯ</p>
+      <h2 class="h2" data-split>Создаём возможности <em>для двух поколений</em></h2>
+      <p class="sec-head__sub">Платформа не просто соединяет поколения — она создаёт новые формы занятости и профессионального сотрудничества.</p>
+    </div>
+
+    <div class="gens">
+      <article class="gen gen--young reveal">
+        <div class="gen__art">
+          <div class="avatar" data-avatar="young1"></div>
+          <div class="avatar" data-avatar="young2"></div>
+          <div class="avatar" data-avatar="young3"></div>
+        </div>
+        <div class="gen__body">
+          <p class="gen__kicker mono">МОЛОДОЕ ПОКОЛЕНИЕ</p>
+          <h3 class="gen__title">Энергия, идеи, цифровые навыки</h3>
+          <ul class="gen__list">
+            <li><svg class="ic"><use href="#i-check"/></svg>Работа над реальными бизнес-задачами</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Межуниверситетские команды</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Практические навыки</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Стажировки и оплачиваемые проектные задания</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Собственные стартапы</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Трудоустройство и открытие своего бизнеса</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="gens__plus" aria-hidden="true"><span>+</span></div>
+
+      <article class="gen gen--senior reveal">
+        <div class="gen__art">
+          <div class="avatar" data-avatar="senior1"></div>
+          <div class="avatar" data-avatar="senior2"></div>
+        </div>
+        <div class="gen__body">
+          <p class="gen__kicker mono">СТАРШЕЕ ПОКОЛЕНИЕ</p>
+          <h3 class="gen__title">Опыт, связи, деловая мудрость</h3>
+          <ul class="gen__list">
+            <li><svg class="ic"><use href="#i-check"/></svg>Опытные предприниматели и руководители становятся наставниками</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Специалисты передают знания следующему поколению</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Консультации, обучение команд и участие в проектах на возмездной основе</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Пенсионеры и специалисты предпенсионного возраста продолжают профессиональную деятельность и монетизируют опыт</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <p class="big-quote reveal">Не просто встреча поколений, а <em>новые формы занятости</em> и профессионального сотрудничества.</p>
+  </div>
+</section>
+
+<!-- ============ 05 DUAL MENTORSHIP ============ -->
+<section class="mentor" id="mentorship" data-theme="dark" data-jump="Менторство">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <p class="section-tag mono"><span>05</span> ГЛАВНАЯ ОСОБЕННОСТЬ ПРОЕКТА</p>
+      <h2 class="mentor__title"><span>Dual</span> <em>Mentorship</em></h2>
+    </div>
+
+    <div class="duo">
+      <svg class="duo__wires" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wire wire--blue" d="M250 210 C 420 210, 420 300, 470 300"/>
+        <path class="wire wire--pink" d="M950 210 C 780 210, 780 300, 730 300"/>
+        <circle class="spark spark--blue" r="5"/>
+        <circle class="spark spark--pink" r="5"/>
+      </svg>
+
+      <article class="duo__person duo__person--young">
+        <div class="avatar avatar--md" data-avatar="mentorYoung"></div>
+        <p class="duo__role mono">МОЛОДОЙ СПЕЦИАЛИСТ</p>
+        <h3>Цифровые технологии</h3>
+        <div class="tags tags--blue"><span>Искусственный интеллект</span><span>Цифровые инструменты</span><span>Инновации</span><span>Новые бизнес-модели</span></div>
+        <p class="duo__note">Энергия нового поколения</p>
+      </article>
+
+      <div class="duo__team">
+        <div class="duo__bulb"><svg class="ic"><use href="#i-bulb"/></svg></div>
+        <figure class="duo__photo">
+          <img src="assets/img/student-team.jpg" alt="Студенческая команда работает над проектом" loading="lazy">
+          <figcaption>Студенческая команда</figcaption>
+        </figure>
+        <div class="duo__steps">
+          <span>Идея</span><i></i><span>Решение</span><i></i><span>Тест</span>
+        </div>
+        <div class="duo__badge"><svg class="ic"><use href="#i-check"/></svg>Бизнес-решение создано и протестировано</div>
+      </div>
+
+      <article class="duo__person duo__person--senior">
+        <div class="avatar avatar--md" data-avatar="mentorSenior"></div>
+        <p class="duo__role mono">ОПЫТНЫЙ ПРЕДПРИНИМАТЕЛЬ</p>
+        <h3>Управление и бизнес</h3>
+        <div class="tags tags--pink"><span>Управление</span><span>Финансы</span><span>Производство</span><span>Переговоры</span><span>Предпринимательство</span></div>
+        <p class="duo__note">Опыт старшего поколения</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="slogan" aria-label="Two generations. One idea. One business.">
+    <div class="slogan__line"><span>TWO GENERATIONS.</span></div>
+    <div class="slogan__line"><span>ONE IDEA.</span></div>
+    <div class="slogan__line"><span class="grad-text">ONE BUSINESS.</span></div>
+  </div>
+</section>
+
+<!-- ============ TEAM BUILDER (interactive) ============ -->
+<section class="team" id="team" data-theme="dark" data-jump="Команда">
+  <div class="container">
+    <div class="sec-head sec-head--center">
+      <p class="section-tag mono"><span>▶</span> ИНТЕРАКТИВ</p>
+      <h2 class="h2" data-split>Соберите команду — <em>почувствуйте Dual Mentorship</em></h2>
+      <p class="sec-head__sub">Выберите трёх студентов и двух наставников под реальную задачу. Сильная команда — это разные навыки и опыт двух поколений.</p>
+    </div>
+
+    <div class="tb">
+      <div class="tb__pool">
+        <div class="tb__group">
+          <p class="tb__label mono">СТУДЕНТЫ · выберите 3</p>
+          <div class="tb__cards" data-pool="student"></div>
+        </div>
+        <div class="tb__group">
+          <p class="tb__label mono">НАСТАВНИКИ · выберите 2</p>
+          <div class="tb__cards" data-pool="mentor"></div>
+        </div>
+        <p class="tb__demo mono">ДЕМО · персонажи вымышленные</p>
+      </div>
+
+      <div class="tb__board">
+        <div class="tb__burst" aria-hidden="true"></div>
+        <div class="tb__task">
+          <p class="mono">ЗАДАЧА ОТ КОМПАНИИ</p>
+          <h3>Сократить одноразовую упаковку в кофейнях у кампуса</h3>
+        </div>
+        <div class="tb__slots">
+          <div class="tb__slot" data-slot="student"><span>Студент</span></div>
+          <div class="tb__slot" data-slot="student"><span>Студент</span></div>
+          <div class="tb__slot" data-slot="student"><span>Студент</span></div>
+          <div class="tb__slot tb__slot--mentor" data-slot="mentor"><span>Наставник</span></div>
+          <div class="tb__slot tb__slot--mentor" data-slot="mentor"><span>Наставник</span></div>
+        </div>
+        <div class="tb__meters">
+          <div class="tb__meter"><span>Разнообразие навыков</span><div><i data-meter="skills"></i></div><b data-val="skills">0%</b></div>
+          <div class="tb__meter"><span>Баланс поколений</span><div><i data-meter="gen"></i></div><b data-val="gen">0%</b></div>
+          <div class="tb__meter"><span>Готовность команды</span><div><i data-meter="ready"></i></div><b data-val="ready">0%</b></div>
+        </div>
+        <p class="tb__hint" id="tbHint" aria-live="polite">Нажмите на участника, чтобы добавить его в команду.</p>
+        <div class="tb__actions">
+          <a href="#join" class="btn btn--pink btn--sm tb__go" id="tbGo" hidden><span>Отправить на Corporate Challenge</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+          <button class="tb__reset mono" id="tbReset" type="button">↺ Сбросить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 IMPACT (horizontal) ============ -->
+<section class="impact" id="impact" data-theme="light" data-jump="Эффект">
+  <div class="impact__pin">
+    <div class="impact__head container">
+      <div>
+        <p class="section-tag mono"><span>06</span> ЭКОНОМИЧЕСКИЙ ЭФФЕКТ</p>
+        <h2 class="h2">От студенческой идеи — <em>к рабочим местам</em></h2>
+      </div>
+      <div class="impact__progress"><span class="mono" id="impactCount">01 / 07</span><div class="impact__bar"><i></i></div></div>
+    </div>
+    <div class="impact__viewport">
+      <div class="impact__track">
+        <article class="step"><span class="step__n">01</span><svg class="step__ic"><use href="#i-user"/></svg><h3>Студент</h3><p>Знания, идея и желание действовать.</p></article>
+        <article class="step"><span class="step__n">02</span><svg class="step__ic"><use href="#i-users"/></svg><h3>Команда</h3><p>Межуниверситетская команда с разными компетенциями.</p></article>
+        <article class="step"><span class="step__n">03</span><svg class="step__ic"><use href="#i-task"/></svg><h3>Бизнес-задача</h3><p>Реальный запрос от компании или предпринимателя.</p></article>
+        <article class="step"><span class="step__n">04</span><svg class="step__ic"><use href="#i-compass"/></svg><h3>Наставники</h3><p>Dual Mentorship: цифровые технологии + опыт управления.</p></article>
+        <article class="step"><span class="step__n">05</span><svg class="step__ic"><use href="#i-cube"/></svg><h3>Прототип</h3><p>Решение собрано и протестировано на практике.</p></article>
+        <article class="step"><span class="step__n">06</span><svg class="step__ic"><use href="#i-building"/></svg><h3>Компания</h3><p>Стартап или внедрение решения в работу предприятия.</p></article>
+        <article class="step step--hot"><span class="step__n">07</span><svg class="step__ic"><use href="#i-spark"/></svg><h3>Новые возможности для занятости</h3><p>Рабочие места, проектная занятость и самореализация для двух поколений.</p></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="results">
+      <article class="result reveal"><svg class="ic"><use href="#i-rocket"/></svg><h3>Новые студенческие стартапы</h3><p>Идеи превращаются в компании с реальными клиентами.</p></article>
+      <article class="result reveal"><svg class="ic"><use href="#i-building"/></svg><h3>Рабочие места в молодых компаниях</h3><p>Стартапы нанимают — и создают занятость вокруг себя.</p></article>
+      <article class="result reveal"><svg class="ic"><use href="#i-coins"/></svg><h3>Оплачиваемые проектные задания</h3><p>Студенты зарабатывают на реальных задачах бизнеса.</p></article>
+      <article class="result reveal"><svg class="ic"><use href="#i-compass"/></svg><h3>Занятость опытных наставников</h3><p>Профессиональный опыт становится востребованной работой.</p></article>
+      <article class="result reveal"><svg class="ic"><use href="#i-cap"/></svg><h3>Университеты + бизнес</h3><p>Вузы и компании работают над общими задачами.</p></article>
+      <article class="result reveal"><svg class="ic"><use href="#i-chart"/></svg><h3>Внедрение решений</h3><p>Студенческие разработки входят в работу предприятий.</p></article>
+    </div>
+    <div class="impact__callout reveal">
+      <p>Проект создаёт не только предпринимателей, но и <em>рабочие места</em>, проектную занятость, возможности для самореализации и передачи профессионального опыта.</p>
+      <p class="disclaimer disclaimer--dark"><svg class="ic"><use href="#i-spark"/></svg> Описаны ожидаемые эффекты модели. Плановые показатели пилота не выдаются за достигнутые результаты.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 REEL ============ -->
+<section class="reel" id="reel" data-theme="dark" data-jump="Ролик">
+  <div class="container">
+    <div class="reel__head">
+      <p class="section-tag mono"><span>07</span> РОЛИК</p>
+      <h2 class="h2 h2--xl" data-split>Смотреть <em>«Призму»</em></h2>
+    </div>
+    <div class="reel__frame" id="reelFrame" data-cursor="Смотреть">
+      <video id="reelVideo" preload="metadata" playsinline poster="assets/img/poster.jpg">
+        <source src="assets/video/prizma-720.mp4" type="video/mp4">
+      </video>
+      <button class="reel__play" id="reelPlay" aria-label="Смотреть ролик">
+        <span class="reel__play-ring"></span>
+        <svg class="ic"><use href="#i-play"/></svg>
+      </button>
+      <div class="reel__hud reel__hud--tl mono">REC ● ПРИЗМА_ВОЗМОЖНОСТЕЙ.MP4</div>
+      <div class="reel__hud reel__hud--br mono">02:00 · FULL HD</div>
+    </div>
+    <div class="reel__meta">
+      <div><b class="mono">01</b><span>Потенциал</span></div>
+      <div><b class="mono">02</b><span>Проблема</span></div>
+      <div><b class="mono">03</b><span>Решение</span></div>
+      <div><b class="mono">04</b><span>Dual Mentorship</span></div>
+      <div><b class="mono">05</b><span>Два поколения</span></div>
+      <div><b class="mono">06</b><span>Эффект</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 JOIN ============ -->
+<section class="join light" id="join" data-theme="light" data-jump="Участие">
+  <div class="container">
+    <div class="sec-head">
+      <p class="section-tag mono"><span>08</span> ПРИСОЕДИНИТЬСЯ</p>
+      <h2 class="h2" data-split>Найдите своё место <em>в призме</em></h2>
+    </div>
+
+    <div class="roles">
+      <article class="role reveal" style="--c:var(--cobalt)"><svg class="ic"><use href="#i-user"/></svg><h3>Студентам</h3><p>Команда, реальные задачи, наставники, стажировки и путь к своему стартапу.</p></article>
+      <article class="role reveal" style="--c:var(--navy)"><svg class="ic"><use href="#i-cap"/></svg><h3>Университетам</h3><p>Межвузовские проекты и практико-ориентированное обучение вместе с бизнесом.</p></article>
+      <article class="role reveal" style="--c:var(--pink)"><svg class="ic"><use href="#i-building"/></svg><h3>Компаниям</h3><p>Свежие решения ваших задач, пилоты и кадровый резерв.</p></article>
+      <article class="role reveal" style="--c:#C9922E"><svg class="ic"><use href="#i-compass"/></svg><h3>Наставникам</h3><p>Передавайте опыт, консультируйте команды и получайте вознаграждение.</p></article>
+      <article class="role reveal" style="--c:var(--cobalt)"><svg class="ic"><use href="#i-coins"/></svg><h3>Инвесторам</h3><p>Demo Day и Investor Gate: проверенные команды с протестированными решениями.</p></article>
+    </div>
+
+    <form class="form reveal" id="joinForm" novalidate>
+      <div class="form__col">
+        <p class="form__label mono">01 // КТО ВЫ?</p>
+        <div class="chips" role="radiogroup" aria-label="Роль">
+          <label class="chipr"><input type="radio" name="role" value="Студент" checked><span>Студент</span></label>
+          <label class="chipr"><input type="radio" name="role" value="Университет"><span>Университет</span></label>
+          <label class="chipr"><input type="radio" name="role" value="Компания"><span>Компания</span></label>
+          <label class="chipr"><input type="radio" name="role" value="Наставник"><span>Наставник / эксперт</span></label>
+          <label class="chipr"><input type="radio" name="role" value="Инвестор"><span>Инвестор</span></label>
+        </div>
+        <p class="form__label mono">02 // ЧТО ИНТЕРЕСНО?</p>
+        <div class="chips">
+          <label class="chipr"><input type="checkbox" name="interest" value="Команда"><span>Найти команду</span></label>
+          <label class="chipr"><input type="checkbox" name="interest" value="Наставничество"><span>Наставничество</span></label>
+          <label class="chipr"><input type="checkbox" name="interest" value="Бизнес-задачи"><span>Бизнес-задачи</span></label>
+          <label class="chipr"><input type="checkbox" name="interest" value="Стажировка"><span>Стажировка</span></label>
+          <label class="chipr"><input type="checkbox" name="interest" value="Стартап"><span>Свой стартап</span></label>
+        </div>
+      </div>
+      <div class="form__col">
+        <p class="form__label mono">03 // КОНТАКТЫ</p>
+        <label class="field"><input type="text" name="name" placeholder=" " required autocomplete="name"><span>Имя</span></label>
+        <label class="field"><input type="text" name="contact" placeholder=" " required autocomplete="email"><span>Telegram, телефон или e-mail</span></label>
+        <label class="field field--area"><textarea name="message" rows="3" placeholder=" "></textarea><span>Идея, задача или опыт, которым готовы делиться</span></label>
+        <button type="submit" class="btn btn--pink btn--block magnetic"><span>Отправить заявку</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="form__ok" id="formOk" role="status" hidden></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq light" id="faq" data-theme="light">
+  <div class="container faq__grid">
+    <div>
+      <p class="section-tag mono"><span>09</span> ВОПРОСЫ</p>
+      <h2 class="h2">Коротко <em>о главном</em></h2>
+    </div>
+    <div class="faq__list">
+      <details class="qa"><summary>Что такое «Призма возможностей»?<i></i></summary><div class="qa__a"><p>Проект цифровой платформы «Формула успеха», которая соединяет студентов, университеты, предпринимателей, компании, экспертов и инвесторов, чтобы идеи превращались в проекты, стартапы и рабочие места.</p></div></details>
+      <details class="qa"><summary>Что такое Dual Mentorship?<i></i></summary><div class="qa__a"><p>Студенческую команду ведут сразу два наставника: молодой специалист в цифровых технологиях (ИИ, цифровые инструменты, инновации) и опытный предприниматель (управление, финансы, производство, переговоры).</p></div></details>
+      <details class="qa"><summary>Как платформа создаёт рабочие места?<i></i></summary><div class="qa__a"><p>Через оплачиваемые проектные задания, стажировки, новые студенческие стартапы, которые нанимают людей, и возмездную занятость опытных наставников и экспертов.</p></div></details>
+      <details class="qa"><summary>Могут ли участвовать пенсионеры?<i></i></summary><div class="qa__a"><p>Да. Специалисты пенсионного и предпенсионного возраста могут продолжать профессиональную деятельность: наставлять, консультировать и обучать команды на возмездной основе.</p></div></details>
+      <details class="qa"><summary>Откуда цифры на сайте?<i></i></summary><div class="qa__a"><p>Число студентов — Национальный комитет Республики Узбекистан по статистике (на начало 2025/2026 учебного года). Стартапы и инвестиции — IT Park Uzbekistan (outsource.gov.uz), итоги 2025 года. Это общенациональные данные, а не результаты платформы.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="final" id="final" data-theme="dark">
+  <div class="final__glow"></div>
+  <div class="container final__inner">
+    <img class="glass glass--shards" src="assets/img/shards-glass.jpg" alt="" aria-hidden="true" loading="lazy">
+    <div class="final__mark" data-mark="final"></div>
+    <p class="final__kicker mono">ПРИЗМА ВОЗМОЖНОСТЕЙ</p>
+    <p class="final__platform mono">ЦИФРОВАЯ ПЛАТФОРМА</p>
+    <h2 class="final__word"><span>ФОРМУЛА</span> <em>УСПЕХА</em></h2>
+    <p class="final__slogan mono"><i></i>TWO GENERATIONS. ONE IDEA. ONE BUSINESS.<i></i></p>
+    <div class="final__eq">
+      <span class="eqp eqp--blue">Потенциал молодёжи</span><b>+</b>
+      <span class="eqp eqp--sand">Опыт старшего поколения</span><b>+</b>
+      <span class="eqp eqp--pink">Возможности бизнеса</span>
+    </div>
+    <blockquote class="final__quote">«Мы объединяем потенциал молодёжи, профессиональный опыт старшего поколения и возможности бизнеса, чтобы создавать новые идеи, проекты и рабочие места».</blockquote>
+    <a href="#join" class="btn btn--pink btn--lg magnetic"><span>Присоединиться к платформе</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" data-theme="dark">
+  <div class="container">
+    <div class="footer__cols">
+      <div>
+        <p class="footer__h mono">РАЗДЕЛЫ</p>
+        <a href="#potential">Потенциал</a><a href="#problem">Проблема</a><a href="#platform">Платформа</a><a href="#generations">Два поколения</a>
+      </div>
+      <div>
+        <p class="footer__h mono">&nbsp;</p>
+        <a href="#mentorship">Dual Mentorship</a><a href="#impact">Экономический эффект</a><a href="#reel">Ролик</a><a href="#join">Участие</a>
+      </div>
+      <div class="footer__src">
+        <p class="footer__h mono">ИСТОЧНИКИ ДАННЫХ</p>
+        <p>Национальный комитет Республики Узбекистан по статистике — численность студентов вузов, 2025/2026 учебный год.</p>
+        <p>IT Park Uzbekistan (outsource.gov.uz) — стартапы и инвестиции, итоги 2025 года.</p>
+      </div>
+      <div>
+        <p class="footer__h mono">ПРОЕКТ</p>
+        <p class="footer__muted">SHE UNITES · 2026<br>Кейс №02</p>
+        <button class="totop magnetic" id="toTop" aria-label="Наверх"><svg class="ic"><use href="#i-arrow-up"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="footer__word" aria-hidden="true"><span>ФОРМУЛА</span><em>УСПЕХА</em></div>
+  <div class="container footer__bottom mono">
+    <span>© 2026 Формула успеха</span>
+    <span>TWO GENERATIONS. ONE IDEA. ONE BUSINESS.</span>
+  </div>
+</footer>
+
+<!-- ============ JUMP BAR ============ -->
+<nav class="jump" id="jump" aria-label="Быстрый переход"></nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/brand.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -8,6 +8,8 @@
   // Куда отправлять заявки. Пусто = только показываем подтверждение на странице.
   // Подставьте свой endpoint (Formspree, Telegram-бот, Google Apps Script и т.п.).
   const FORM_ENDPOINT = '';
+  // Пока endpoint пуст: после отправки открывается чат Telegram с готовым текстом заявки.
+  const TG_USERNAME = 'siayai';
 
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
@@ -295,6 +297,7 @@
       if (!name) { form.name.closest('.field').classList.add('is-error'); ok = false; }
       if (!contact) { form.contact.closest('.field').classList.add('is-error'); ok = false; }
       if (!ok) { (name ? form.contact : form.name).focus(); return; }
+      if (form.website && form.website.value) return; // honeypot: bots fill hidden field
       const data = {
         role: (form.querySelector('[name=role]:checked') || {}).value,
         interests: $$('[name=interest]:checked', form).map((i) => i.value),
@@ -302,11 +305,40 @@
       };
       const okEl = $('#formOk');
       const btn = $('button[type=submit]', form);
+
+      if (!FORM_ENDPOINT && TG_USERNAME) {
+        const text = [
+          'Здравствуйте! Заявка с сайта «Призма возможностей»',
+          '',
+          `Имя: ${data.name}`,
+          `Контакт: ${data.contact}`,
+          `Роль: ${data.role || '—'}`,
+          data.interests.length ? `Интересы: ${data.interests.join(', ')}` : '',
+          data.message ? `Сообщение: ${data.message}` : ''
+        ].filter(Boolean).join('\n');
+        const url = `https://t.me/${TG_USERNAME}?text=${encodeURIComponent(text)}`;
+        const win = window.open(url, '_blank'); // synchronous in the submit handler: not blocked as popup
+        if (win) win.opener = null;
+        okEl.innerHTML = '';
+        okEl.append(`Спасибо, ${name}! Открылся Telegram с готовой заявкой — нажмите «Отправить». `);
+        const a = document.createElement('a');
+        a.href = url; a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = win ? 'Не открылось? Нажмите здесь' : 'Открыть Telegram';
+        okEl.append(a);
+        okEl.hidden = false;
+        form.reset();
+        if (hasGSAP) gsap.fromTo(okEl, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'expo.out' });
+        return;
+      }
+
       btn.disabled = true;
       try {
         if (FORM_ENDPOINT) {
-          const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+          // text/plain body = "simple" request: no CORS preflight, works with Google Apps Script
+          const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: JSON.stringify(data) });
           if (!r.ok) throw new Error(r.status);
+          const res = await r.json().catch(() => ({ ok: true }));
+          if (res.ok === false) throw new Error(res.error || 'send failed');
         }
         okEl.textContent = `Спасибо, ${name}! Заявка принята — мы свяжемся с вами.`;
         okEl.hidden = false;

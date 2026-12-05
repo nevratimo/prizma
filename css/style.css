@@ -666,6 +666,7 @@ svg use{pointer-events:none}
 .field.is-error input{border-color:#FF6B6B}
 .form .btn{margin-top:12px}
 .form__ok{padding:14px 18px; border-radius:14px; background:rgba(24,169,87,.15); color:#7BE3A8; font-weight:600}
+.form__ok a{color:#fff; text-decoration:underline; text-underline-offset:3px; white-space:nowrap}
 @media (max-width:900px){ .form{grid-template-columns:1fr} }
 
 /* =========================================================
